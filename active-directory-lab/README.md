@@ -7,11 +7,14 @@ Build practical experience with Active Directory Domain Services and common user
 
 ## Lab Environment
 
-- Host operating system: To be confirmed
-- Virtualisation software: Oracle VirtualBox
-- Server operating system: To be selected
-- Client operating system: To be selected
-- Domain name: To be configured
+| Host Operating System | Windows 11 Pro |
+| Processor | AMD Ryzen 7 5800X |
+| Host Memory | 32 GB DDR4 |
+| Virtualisation Software | Oracle VirtualBox |
+| Server Operating System | Windows Server 2025 |
+| Client Operating System | Windows 11 Pro (Planned) |
+| Domain Name | To be configured |
+| Network Configuration | To be configured |
 
 ## Planned Tasks
 
