@@ -7,6 +7,8 @@ Build practical experience with Active Directory Domain Services and common user
 
 ## Lab Environment
 
+| Component | Configuration |
+| --- | --- |
 | Host Operating System | Windows 11 Pro |
 | Processor | AMD Ryzen 7 5800X |
 | Host Memory | 32 GB DDR4 |
@@ -15,6 +17,8 @@ Build practical experience with Active Directory Domain Services and common user
 | Client Operating System | Windows 11 Pro (Planned) |
 | Domain Name | To be configured |
 | Network Configuration | To be configured |
+
+**Project Status:** In Progress
 
 ## Planned Tasks
 
