@@ -31,6 +31,23 @@ Build practical experience with Active Directory Domain Services and common user
 - [ ] Join a Windows client to the domain, if supported by the available editions.
 - [ ] Test and document the results.
 
+
+
+## 1. Initial Server Configuration
+
+Inspected the Windows Server 2025 environment using
+Server Manager to establish a baseline before making
+administrative changes.
+
+The initial configuration showed:
+- Automatically generated computer name.
+- Default workgroup membership.
+- Dynamic IP addressing through DHCP.
+- Microsoft Defender Firewall enabled.
+- Remote Desktop disabled.
+
+![Initial Server Configuration](screenshots/01-initial-server-configuration.png)
+
 ## Troubleshooting Log
 
 Record any errors, their causes, the steps taken to resolve them and the final result.
