@@ -22,7 +22,7 @@ Build practical experience with Active Directory Domain Services and common user
 
 ## Planned Tasks
 
-- [ ] Set up a Windows Server virtual machine.
+- [x] Set up a Windows Server virtual machine.
 - [ ] Install Active Directory Domain Services.
 - [ ] Configure a test domain.
 - [ ] Create organisational units for different departments.
