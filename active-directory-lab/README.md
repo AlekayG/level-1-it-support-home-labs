@@ -14,7 +14,7 @@ Build practical experience with Active Directory Domain Services and common user
 | Host Memory | 32 GB DDR4 |
 | Virtualisation Software | Oracle VirtualBox |
 | Server Operating System | Windows Server 2025 |
-| Client Operating System | Windows 11 Pro (Planned) |
+| Client Operating System | Windows 11 Pro  |
 | Domain Name | To be configured |
 | Network Configuration | To be configured |
 
