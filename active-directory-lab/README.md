@@ -48,6 +48,20 @@ The initial configuration showed:
 
 ![Initial Server Configuration](screenshots/01-initial-server-configuration.png)
 
+### 2. Server Hostname Configuration
+
+Renamed the Windows Server from its automatically
+generated hostname to DC01, following a structured
+enterprise naming convention.
+
+- DC: Domain Controller
+- 01: First server of this type
+
+Verified the hostname using Server Manager and the
+hostname command in Command Prompt.
+
+![Server Hostname Configuration](screenshots/02-server-hostname-configured.png)
+
 ## Troubleshooting Log
 
 Record any errors, their causes, the steps taken to resolve them and the final result.
